@@ -1,0 +1,100 @@
+/* Whole page background */
+body {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main todo container */
+.todo {
+  background-color: #1e1e1e;
+  padding: 20px;
+  max-width: 400px;
+  margin: 40px auto;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Title */
+.todo h1 {
+  text-align: center;
+  color: #00ff99;
+  margin-bottom: 20px;
+}
+
+/* Input box */
+.todo input[type="text"] {
+  width: 75%;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+/* Add button */
+.todo button {
+  padding: 10px 14px;
+  background-color: #00ff99;
+  border: none;
+  border-radius: 5px;
+  color: black;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.todo button:hover {
+  background-color: #00cc7a;
+}
+
+/* Task list */
+.todo ol {
+  padding-left: 20px;
+  margin-top: 20px;
+}
+
+.todo li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2a2a2a;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 8px;
+}
+
+/* Task text */
+.todo .text {
+  flex-grow: 1;
+}
+
+/* Buttons inside tasks */
+.todo li button {
+  margin-left: 6px;
+  padding: 5px 8px;
+  font-size: 14px;
+}
+
+.todo li button.del-btn {
+  background-color: #ff4d4d;
+  color: white;
+}
+
+.todo li button.del-btn:hover {
+  background-color: #cc0000;
+}
+
+.todo li button.move-up,
+.todo li button.move-down {
+  background-color: #4da6ff;
+  color: white;
+}
+
+.todo li button.move-up:hover,
+.todo li button.move-down:hover {
+  background-color: #0066cc;
+}
